@@ -15,7 +15,7 @@ simd = ["simd-minimizers", "packed-seq", "dashmap", "fixedbitset", "rustc-hash",
 [dependencies]
 bio = "3.0.0"
 lazy_static = "1.5.0"
-memchr = "2.8.0"
+memchr = "2.8.1"
 thiserror = "2.0.18"
 flate2 = { version = "1.1.9", optional = true }
 needletail = { version = "0.6.3", optional = true }
