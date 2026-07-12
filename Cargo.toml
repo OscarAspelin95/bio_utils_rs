@@ -13,7 +13,7 @@ io = ["flate2", "needletail", "serde", "serde_json"]
 simd = ["simd-minimizers", "packed-seq", "dashmap", "fixedbitset", "rustc-hash", "rayon"]
 
 [dependencies]
-bio = "3.0.0"
+bio = "4.0.1"
 lazy_static = "1.5.0"
 memchr = "2.8.1"
 thiserror = "2.0.18"
